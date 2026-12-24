@@ -1,0 +1,33 @@
+<link rel="stylesheet" href="./style.css">
+<div class="container">
+  <header>
+    <h1>COOK BY TTK</h1>
+    <p>Your ingredients. Your next meal.</p>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <h2>What do you have?</h2>
+      <input id="ingredients" type="text"
+        placeholder="e.g. Rice, eggs, tomatoes...">
+      <button onclick="findRecipes()">Find Recipes</button>
+    </section>
+
+    <section class="search-section">
+      <h2>Looking for something specific?</h2>
+      <input id="meal" type="text"
+        placeholder="e.g. Jollof rice">
+      <button onclick="searchMeal()">Search Meals</button>
+    </section>
+
+    <section>
+      <h2>Your Recipe Results</h2>
+      <div id="results">
+        <p>Your recipes will appear here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>COOK BY TTK © 2026</footer>
+</div>
+<script src="./script.js"></script>
